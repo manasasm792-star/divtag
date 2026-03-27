@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+#A, #B, #C{
+    width: 450px;
+    height: 150px;
+}
+
+#A{
+    background-color: #FF9933;
+}
+
+#B{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#C{
+    background-color: #138808;
+}
+
+#D{
+    height: 90px;
+    width: 90px;
+    border: 4px solid navy;
+    border-radius: 50%;
+    position: relative;
+}
+
+#D::before{
+    content: "";
+    position: absolute;
+    width: 4px;
+    height: 90px;
+    background: navy;
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+}
+
+#D::after{
+    content: "";
+    position: absolute;
+    width: 90px;
+    height: 4px;
+    background: navy;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+}
+
+</style>
+</head>
+<body>
+
+<div id="A"></div>
+<div id="B">
+    <div id="D"></div>
+</div>
+<div id="C"></div>
+
+</body>
+</html>

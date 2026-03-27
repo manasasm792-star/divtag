@@ -1,0 +1,50 @@
+nav{
+    border: 0px solid red;
+    height: 100px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+    background-image: linear-gradient( black,white);
+
+}
+
+.child1,.child2 {
+    border: 0px solid red;
+    height: 25%;
+    
+}
+.child1{
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.child2{
+    width: 25%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+img {
+    width: 70%;
+    mix-blend-mode: multiply;
+}
+@media screen and(min-width:0px)and(max-width:950px) {
+    .watch{
+        display: none;
+    }
+    
+}
+@media screen and(min-width:0px)and(max-width:750px) {
+    .i-phopne{
+        display: none;
+    }
+    
+}
+@media screen and(min-width:0px)and(max-width:500px) {
+    .mac{
+        display: none;
+    }
+    
+}

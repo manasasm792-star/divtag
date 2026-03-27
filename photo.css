@@ -1,0 +1,16 @@
+#photo{
+    align-items: center;
+    
+}
+
+
+
+#A{
+    border:2px solid red;
+    height: 200px;
+    width: 300px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
